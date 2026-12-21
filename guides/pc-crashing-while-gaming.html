@@ -183,6 +183,7 @@
                 <ul>
                 <li><a href="#crash-type">Crash types</a></li>
                 <li><a href="#event-41">Event 41</a></li>
+                <li><a href="#stop-codes">Blue screen codes</a></li>
                 <li><a href="#checks">The checks, in order</a></li>
                 <li><a href="#hardware">When it is hardware</a></li>
                 <li><a href="#bring-it-in">When to bring it in</a></li>
@@ -208,6 +209,17 @@
                 <li><strong>BugcheckCode is not zero:</strong> there was a Stop error, which is a blue screen. Look at memory, drivers and settings first.</li>
                 </ul>
                 <p class="lt-src">Source: <a href="https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/event-id-41-restart" rel="noopener">Microsoft, advanced troubleshooting for Event ID 41</a>.</p>
+                <h2 id="stop-codes">What the blue screen code tells you</h2>
+                <p><strong>The stop code on a blue screen narrows down which part to test first. Write it down before the PC restarts, or find it later in Event Viewer.</strong></p>
+                <p>These four turn up often on gaming PCs. The middle column is what Microsoft's own reference says about each code.</p>
+                <div class="table-wrap"><table class="spec-table"><thead><tr><th>Stop code</th><th>What Microsoft says it means</th><th>Check first</th></tr></thead><tbody>
+                <tr><td>VIDEO_TDR_FAILURE (0x116)</td><td>Windows could not reset the display driver after the graphics card stopped responding. The causes it lists include an old display driver, overclocking, poor cooling, not enough power and faulty hardware</td><td>The graphics driver, then the card's temperature and its power cables. If those are fine, the card needs testing</td></tr>
+                <tr><td>WHEA_UNCORRECTABLE_ERROR (0x124)</td><td>A fatal hardware error. It lists heat, overclocking and failing hardware, memory or processor</td><td>Turn off any overclock, check the fans and temperatures, then test the memory</td></tr>
+                <tr><td>MEMORY_MANAGEMENT (0x1A)</td><td>A severe memory management error. It suggests running the Windows Memory Diagnostic</td><td>The memory: run the diagnostic, then try one stick at a time</td></tr>
+                <tr><td>CLOCK_WATCHDOG_TIMEOUT (0x101)</td><td>A processor core stopped responding</td><td>Reset the BIOS to its defaults to remove any overclock or undervolt, then check the processor's temperature</td></tr>
+                </tbody></table></div>
+                <p>A stop code is a pointer, not a verdict. If the same code keeps coming back after the checks in the right-hand column, tell us the code when you call. The $180 diagnostic covers the whole PC, and the graphics card is examined as part of it on the same bench where we repair graphics cards at component level.</p>
+                <p class="lt-src">Sources: Microsoft bug check reference for <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-0x116---video-tdr-failure" rel="noopener">0x116</a>, <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-0x124---whea-uncorrectable-error" rel="noopener">0x124</a>, <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-0x1a--memory-management" rel="noopener">0x1A</a> and <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-0x101---clock-watchdog-timeout" rel="noopener">0x101</a>, read 21 December 2026.</p>
                 <h2 id="checks">Work through it in this order</h2>
                 <p><strong>Start with what costs nothing, and change one thing at a time.</strong></p>
                 <ol>
@@ -234,6 +246,8 @@
                 <p><strong>Bring it in when the crashes continue at default settings, or when the next step would be buying a part to see if it helps.</strong> Our bench diagnostic is $180 and is waived if you go ahead. It covers the whole PC, and the graphics card is examined as part of it on the same bench where we repair graphics cards at component level.</p>
                 <p>Drop-off is by arrangement near Castle Hill. We do not offer pickup or on-site repairs.</p>
                 <h2 id="faq">Questions</h2>
+                <h3>What does VIDEO_TDR_FAILURE mean on a gaming PC?</h3>
+                <p>It is blue screen code 0x116. Windows could not reset the display driver after the graphics card stopped responding. Microsoft lists an old display driver, overclocking, poor cooling, not enough power and faulty hardware as causes. If a fresh driver and normal temperatures do not stop it, the graphics card and its power need testing.</p>
                 <h3>Why does my PC randomly crash during gaming?</h3>
                 <p>Games load the graphics card, processor and power supply harder than anything else, so a marginal part fails there first. The usual causes are heat, a power supply that cannot hold up under load, unstable memory settings, a graphics driver or the graphics card itself.</p>
                 <h3>How can I tell if RAM is causing crashes?</h3>
@@ -578,6 +592,14 @@
       "@type": "FAQPage",
       "@id": "https://www.computerrepairspronto.com.au/guides/pc-crashing-while-gaming#faq",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does VIDEO_TDR_FAILURE mean on a gaming PC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is blue screen code 0x116. Windows could not reset the display driver after the graphics card stopped responding. Microsoft lists an old display driver, overclocking, poor cooling, not enough power and faulty hardware as causes. If a fresh driver and normal temperatures do not stop it, the graphics card and its power need testing."
+          }
+        },
         {
           "@type": "Question",
           "name": "Why does my PC randomly crash during gaming?",
