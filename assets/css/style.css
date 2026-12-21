@@ -1784,3 +1784,28 @@ a[href^="tel:"] {
   .spec-table.stack tbody td:first-child::before { display: none; }
   .spec-table.stack tr { padding-top: 0; }
 }
+
+/* Gaming PC menu: two columns (services, fault guides) so it fits on a laptop screen */
+.dropdown,
+.dropdown li {
+  list-style: none;
+}
+
+.dropdown-wide a {
+  white-space: nowrap;
+}
+
+.nav-menu > li.has-dropdown:hover .dropdown-wide {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(9, auto);
+}
+
+/* Seven top menu items: tighten the bar on small laptops and tablets so it stays on one row */
+@media (min-width: 769px) and (max-width: 1023px) {
+  .nav-menu > li > a {
+    padding: 16px 10px;
+    font-size: 0.8125rem;
+    letter-spacing: 0;
+  }
+}
