@@ -211,7 +211,7 @@
                 <li>the card is worth little more than two hundred dollars second-hand, so two lots of freight plus a diagnostic would swallow it;</li>
                 <li>the card is recent enough for the retailer or the manufacturer's warranty.</li>
                 </ul>
-                <p>If you do take it to someone local, get four answers first. Do they fix the board or swap the card? Is a starting price written down anywhere? How many months of warranty cover the repair? And what is the bill if they cannot fix it? Our answers: board-level, from $330, 12 months, and $180 plus return postage if the card cannot be saved. Before boxing anything, the <a href="/guides/gpu-artifacting">artefacting guide</a> walks through checks that separate a failing card from a driver or cable fault.</p>
+                <p>If you do take it to someone local, get four answers first. Do they fix the board or swap the card? Is a starting price written down anywhere? How many months of warranty cover the repair? And what is the bill if they cannot fix it? Our answers: board-level, from $330, 12 months, and $180 plus return postage and $15 handling if the card cannot be saved. Before boxing anything, the <a href="/guides/gpu-artifacting">artefacting guide</a> walks through checks that separate a failing card from a driver or cable fault.</p>
 
                 <h2>Weather at 863 metres and the faults it brings</h2>
                 <p>Orange is high country, and the Bureau of Meteorology's Orange Airport AWS shows it. July's mean minimum is 0.6 °C. On average 52.1 nights a year drop to 0 °C or below, and the lowest reading on record is −8.3 °C, on 28 June 2006. For electronics the hazard is condensation: bring a chilled card, or a whole PC, into a heated room and moisture can form on it. Wait until it is at room temperature before switching on, and treat a card that comes back by post in July the same way.</p>
@@ -232,7 +232,7 @@
                 <tr><td data-label="What failed">Not known yet</td><td data-label="Repair">Diagnosis on the bench</td><td data-label="Price">$180, waived once the repair is approved</td></tr>
                 <tr><td data-label="What failed">Loss or damage in transit</td><td data-label="Repair">Extra Cover, a card you value at $3,000</td><td data-label="Price">$72.50, plus $2.95 signature</td></tr>
                 </tbody></table></div>
-                <p>The cover arithmetic: $100 comes built into Parcel Post and Express Post. Every extra $100 of value, or part of it, costs $2.50 of Extra Cover, capped at $5,000 of cover, so the remaining $2,900 on a $3,000 card is 29 steps of $2.50, or $72.50. Signature on Delivery ($2.95) is compulsory since the card is valued above $500. Postage in both directions is on top. To claim, you need the receipt from lodging it plus evidence of what the card is worth, the claim must be made within 6 months, and inadequate packing means no payment.</p>
+                <p>The cover arithmetic: $100 comes built into Parcel Post and Express Post. Every extra $100 of value, or part of it, costs $2.50 of Extra Cover, capped at $5,000 of cover, so the remaining $2,900 on a $3,000 card is 29 steps of $2.50, or $72.50. Signature on Delivery ($2.95) is compulsory since the card is valued above $500. Postage in both directions is on top. We add $15 handling to the return. To claim, you need the receipt from lodging it plus evidence of what the card is worth, the claim must be made within 6 months, and inadequate packing means no payment.</p>
                 <p>Once the card arrives, thermal and firmware jobs spend 1–2 business days on the bench, power stage and memory work 3–7, reballs and physical damage 5–10; anything intermittent, or waiting on a part, takes longer. We repair any desktop GeForce or Radeon, whether ASUS, MSI, Sapphire, XFX or EVGA built the board; repair pays best on the three latest GeForce generations (RTX 30, 40, 50) and AMD's RX 6000–9000 range.</p>
 
                 <h2>Five things to do before posting from Orange</h2>
@@ -254,7 +254,7 @@
 
                 <h2>Questions</h2>
                 <h3>What will a graphics card repair cost me from Orange?</h3>
-                <p>The same as in Sydney. Thermal and firmware jobs start from $330, connectors and ports from $370, power stages from $430, memory from $530 and reballs from $630. Diagnosis is $180 and is waived if you go ahead. On top, you pay postage both ways and any Extra Cover you choose: $72.50 for a card you value at $3,000.</p>
+                <p>The same as in Sydney. Thermal and firmware jobs start from $330, connectors and ports from $370, power stages from $430, memory from $530 and reballs from $630. Diagnosis is $180 and is waived if you go ahead. On top, you pay postage both ways and any Extra Cover you choose: $72.50 for a card you value at $3,000. A $15 handling fee is added to the return.</p>
                 <h3>Can anyone in Orange repair a graphics card at board level?</h3>
                 <p>We could not find one. Orange's computer shops handle general PC and phone repairs, and the only graphics card service in the local results is replacement, offered by an onsite network. None publishes GPU prices or a GPU warranty. If a local technician offers to help, ask whether that means board repair or a replacement card, and get the warranty in writing.</p>
                 <h3>Why is Express Post from Orange not guaranteed next day?</h3>
@@ -316,8 +316,8 @@
 
                                         <label for="miRet">How would you like it sent back?</label>
                                         <select id="miRet" name="return_postage">
-                                            <option>I will put a prepaid return label in the box</option>
-                                            <option>Add return postage to my invoice</option>
+                                            <option>I will put a prepaid return label in the box ($15 handling applies)</option>
+                                            <option>Add return postage and $15 handling to my invoice</option>
                                             <option>Not sure yet</option>
                                         </select>
 
@@ -330,7 +330,7 @@
                                         <label for="miMsg">Anything else? <span style="font-weight:400;">(optional)</span></label>
                                         <textarea id="miMsg" name="message" placeholder="When it started, what you have already tried, whether it has been opened before, and whether you run AI models on it."></textarea>
 
-                        <label for="miTerms" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miTerms" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="terms_accepted" value="Yes: $180 diagnostic pays for testing time and is not refunded if the fault does not show up or the card is not worth repairing" required><span>I have read the <a href="../terms.html" target="_blank" rel="noopener">repair terms</a>. I understand the $180 diagnostic pays for testing time, so it is not refunded if the fault does not show up or the card is not worth repairing. This does not limit my rights under the Australian Consumer Law.</span></label>
+                        <label for="miTerms" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miTerms" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="terms_accepted" value="Yes: $180 diagnostic pays for testing time and is not refunded if the fault does not show up or the card is not worth repairing; $15 handling is added to a posted return" required><span>I have read the <a href="../terms.html" target="_blank" rel="noopener">repair terms</a>. I understand the $180 diagnostic pays for testing time, so it is not refunded if the fault does not show up or the card is not worth repairing. If you post my card back, a $15 handling fee is added to the postage. This does not limit my rights under the Australian Consumer Law.</span></label>
 
                                         <label class="gpu-hp" for="miBot" aria-hidden="true">Leave this empty<input id="miBot" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
 
@@ -615,7 +615,7 @@
      "name": "What will a graphics card repair cost me from Orange?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The same as in Sydney. Thermal and firmware jobs start from $330, connectors and ports from $370, power stages from $430, memory from $530 and reballs from $630. Diagnosis is $180 and is waived if you go ahead. On top, you pay postage both ways and any Extra Cover you choose: $72.50 for a card you value at $3,000."
+      "text": "The same as in Sydney. Thermal and firmware jobs start from $330, connectors and ports from $370, power stages from $430, memory from $530 and reballs from $630. Diagnosis is $180 and is waived if you go ahead. On top, you pay postage both ways and any Extra Cover you choose: $72.50 for a card you value at $3,000. A $15 handling fee is added to the return."
      }
     },
     {

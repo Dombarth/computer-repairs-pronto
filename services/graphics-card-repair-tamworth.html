@@ -233,7 +233,7 @@
                 <tr><td>Diagnosis before any quote</td><td>$180, waived if you proceed</td></tr>
                 <tr><td>Extra Cover each way, for a card you value at $3,600</td><td>$87.50, plus $2.95 signature</td></tr>
                 </tbody></table></div>
-                <p>Every repair price is a floor; the diagnostic fixes the quote, and no work starts without your go-ahead. Parcel Post and Express Post both include $100 of cover; Extra Cover is $2.50 per extra $100 of value, with a part of $100 counted as a whole one, to a maximum of $5,000. Insure a card you value at $3,600 and, after the included $100, $3,500 remains: 35 lots, or $87.50 per parcel. Anything valued above $500 must also go with Signature on Delivery, which costs $2.95. If the card proves unrepairable, you pay the $180 and the return postage and get an explanation of why. Turn the quote down on a card we can fix and the bill is the same, with the price but no account of what failed.</p>
+                <p>Every repair price is a floor; the diagnostic fixes the quote, and no work starts without your go-ahead. Parcel Post and Express Post both include $100 of cover; Extra Cover is $2.50 per extra $100 of value, with a part of $100 counted as a whole one, to a maximum of $5,000. Insure a card you value at $3,600 and, after the included $100, $3,500 remains: 35 lots, or $87.50 per parcel. Anything valued above $500 must also go with Signature on Delivery, which costs $2.95. If the card proves unrepairable, you pay the $180, the return postage and $15 handling, and get an explanation of why. Turn the quote down on a card we can fix and the bill is the same, with the price but no account of what failed.</p>
                 <p>We take desktop NVIDIA and AMD cards whoever built the board, from ASUS and MSI to Palit and XFX; RTX 30, 40 and 50 cards and the Radeon RX 6000–9000 range are the ones most often worth fixing. If the screen shows coloured blocks or lines rather than going black, read our <a href="/guides/gpu-artifacting">guide to GPU artefacting</a> first, as a cable or driver can cause the same picture.</p>
 
                 <h2>Posting a card from Tamworth</h2>
@@ -243,7 +243,7 @@
                 <li><strong>Pack for up to four days on the road.</strong> Anti-static bag, a snug rigid inner box, then an outer box with 7cm or more of padding on every side. Shake it and listen. Australia Post pays nothing on a card it finds was not adequately packed.</li>
                 <li><strong>Mind the courier's limits.</strong> Sendle's extra cover stops at $1,500, well short of a card you value at $3,600, and CouriersPlease leaves electronic devices out of its included cover.</li>
                 </ul>
-                <p>Send the card by itself with its cooler on, in a plain box; leave the leads, brackets and retail packaging at home. For the return leg, either enclose a prepaid label or let us add the postage, at cost, to your invoice. The full packing steps are on our <a href="/services/graphics-card-repair-australia">mail-in repair hub</a>. Water-cooled card? Send it with the water block or all-in-one cooler fitted, plus every bracket and faceplate, because we stress-test it on that after the repair. See <a href="/guides/water-cooled-graphics-card-repair">how to drain and pack a water-cooled card</a>.</p>
+                <p>Send the card by itself with its cooler on, in a plain box; leave the leads, brackets and retail packaging at home. For the return leg, either enclose a prepaid label or let us add the postage, at cost, to your invoice. We also charge a $15 handling fee for each return. The full packing steps are on our <a href="/services/graphics-card-repair-australia">mail-in repair hub</a>. Water-cooled card? Send it with the water block or all-in-one cooler fitted, plus every bracket and faceplate, because we stress-test it on that after the repair. See <a href="/guides/water-cooled-graphics-card-repair">how to drain and pack a water-cooled card</a>.</p>
 
                 <h2>A card still under warranty</h2>
                 <p>If the card is recent and you bought it new from a business, go back to that retailer before posting it anywhere. Under the Australian Consumer Law, a major fault means you choose whether to take a refund or a replacement, and the shop must handle it itself instead of pointing you to the manufacturer. The maker's warranty is extra, never a substitute. None of this covers misuse or a card bought privately, which is where a paid repair makes sense.</p>
@@ -316,8 +316,8 @@
 
                                         <label for="miRet">How would you like it sent back?</label>
                                         <select id="miRet" name="return_postage">
-                                            <option>I will put a prepaid return label in the box</option>
-                                            <option>Add return postage to my invoice</option>
+                                            <option>I will put a prepaid return label in the box ($15 handling applies)</option>
+                                            <option>Add return postage and $15 handling to my invoice</option>
                                             <option>Not sure yet</option>
                                         </select>
 
@@ -330,7 +330,7 @@
                                         <label for="miMsg">Anything else? <span style="font-weight:400;">(optional)</span></label>
                                         <textarea id="miMsg" name="message" placeholder="When it started, what you have already tried, whether it has been opened before, and whether you run AI models on it."></textarea>
 
-                        <label for="miTerms" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miTerms" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="terms_accepted" value="Yes: $180 diagnostic pays for testing time and is not refunded if the fault does not show up or the card is not worth repairing" required><span>I have read the <a href="../terms.html" target="_blank" rel="noopener">repair terms</a>. I understand the $180 diagnostic pays for testing time, so it is not refunded if the fault does not show up or the card is not worth repairing. This does not limit my rights under the Australian Consumer Law.</span></label>
+                        <label for="miTerms" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miTerms" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="terms_accepted" value="Yes: $180 diagnostic pays for testing time and is not refunded if the fault does not show up or the card is not worth repairing; $15 handling is added to a posted return" required><span>I have read the <a href="../terms.html" target="_blank" rel="noopener">repair terms</a>. I understand the $180 diagnostic pays for testing time, so it is not refunded if the fault does not show up or the card is not worth repairing. If you post my card back, a $15 handling fee is added to the postage. This does not limit my rights under the Australian Consumer Law.</span></label>
 
                                         <label class="gpu-hp" for="miBot" aria-hidden="true">Leave this empty<input id="miBot" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
 

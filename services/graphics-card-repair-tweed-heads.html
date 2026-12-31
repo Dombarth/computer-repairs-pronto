@@ -219,7 +219,7 @@
                 <tr><td>Part replaced, or whole card?</td><td>The part</td></tr>
                 <tr><td>Published starting price?</td><td>From $330, then a fixed quote</td></tr>
                 <tr><td>Warranty length?</td><td>Twelve months on parts and labour, same fault</td></tr>
-                <tr><td>Bill if it cannot be fixed?</td><td>$180 plus return postage, with the reason</td></tr>
+                <tr><td>Bill if it cannot be fixed?</td><td>$180 plus return postage and $15 handling, with the reason</td></tr>
                 </tbody></table></div>
                 <p>Stay local for a card worth two hundred dollars or so second-hand, a possible driver or software fault, or a card still under its manufacturer's warranty. A custom PC shop can also try a known-good card in your machine to prove where the fault lies, and our <a href="/guides/gpu-artifacting">guide to artefacting</a> has checks to run at home.</p>
 
@@ -249,7 +249,7 @@
                 <li><strong>Express, over the counter.</strong> A day each way against two to four for Parcel Post, and weekday counter lodgement meets the guarantee's lodgement condition and gets you a receipt.</li>
                 <li><strong>Pack for the trip.</strong> Australia Post suggests a snug, rigid box inside a second box with cushioning between; add Sendle's anti-static bag, 7 cm-plus of padding and shake test, and Aramex's plain, unbranded outer box. Cooler on, job number in, nothing else. "Fragile" labels are not fail-safe. Water-cooled card? Send it with the water block or all-in-one cooler fitted, plus every bracket and faceplate, because we stress-test it on that after the repair. See <a href="/guides/water-cooled-graphics-card-repair">how to drain and pack a water-cooled card</a>.</li>
                 <li><strong>Wet-season wrapping.</strong> October to March, slip the parcel into a plastic bag for the trip to the Post Office.</li>
-                <li><strong>PO Box returns.</strong> Returns can go to a PO Box, NSW or Queensland side. Include a prepaid label, or have return postage added to the invoice at cost.</li>
+                <li><strong>PO Box returns.</strong> Returns can go to a PO Box, NSW or Queensland side. Include a prepaid label, or have return postage added to the invoice at cost. Whichever you pick, $15 handling is added.</li>
                 </ul>
                 <p>The complete packing guide lives on the <a href="/services/graphics-card-repair-australia">mail-in hub</a>.</p>
 
@@ -270,7 +270,7 @@
                 <h3>Can a Tweed graphics card damaged by flood or storm be fixed?</h3>
                 <p>Storm damage often can. When a surge gets through the PC's power supply it can kill the card's power stages, and those are replaced from $430. Flood is harder: cards that have sat under water are frequently uneconomic to fix, and any PC that went under should not be powered up before a licensed electrician has looked at it, per NSW SES and Essential Energy advice. The $180 diagnostic is how we check which case yours is.</p>
                 <h3>Can you post my repaired card to a PO Box in the Tweed?</h3>
-                <p>Yes, returns to a PO Box are no problem, on the Tweed or Gold Coast side. Either put a prepaid return label in with the card, or let the return postage be added to your invoice at cost. You still choose the service and cover for the journey home, and the card is sent once the invoice is paid. Express keeps the return to an estimated single business day.</p>
+                <p>Yes, returns to a PO Box are no problem, on the Tweed or Gold Coast side. Either put a prepaid return label in with the card, or let the return postage be added to your invoice at cost. We also charge a $15 handling fee for each return. You still choose the service and cover for the journey home, and the card is sent once the invoice is paid. Express keeps the return to an estimated single business day.</p>
 
                 <h2 id="mail-in-form">Start a Mail-In GPU Repair from Tweed Heads</h2>
                 <p>Tell us the card and what it is doing. We come back with the likely cause, a starting price, the workshop address and your job number.</p>
@@ -324,8 +324,8 @@
 
                                         <label for="miRet">How would you like it sent back?</label>
                                         <select id="miRet" name="return_postage">
-                                            <option>I will put a prepaid return label in the box</option>
-                                            <option>Add return postage to my invoice</option>
+                                            <option>I will put a prepaid return label in the box ($15 handling applies)</option>
+                                            <option>Add return postage and $15 handling to my invoice</option>
                                             <option>Not sure yet</option>
                                         </select>
 
@@ -338,7 +338,7 @@
                                         <label for="miMsg">Anything else? <span style="font-weight:400;">(optional)</span></label>
                                         <textarea id="miMsg" name="message" placeholder="When it started, what you have already tried, whether it has been opened before, and whether you run AI models on it."></textarea>
 
-                        <label for="miTerms" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miTerms" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="terms_accepted" value="Yes: $180 diagnostic pays for testing time and is not refunded if the fault does not show up or the card is not worth repairing" required><span>I have read the <a href="../terms.html" target="_blank" rel="noopener">repair terms</a>. I understand the $180 diagnostic pays for testing time, so it is not refunded if the fault does not show up or the card is not worth repairing. This does not limit my rights under the Australian Consumer Law.</span></label>
+                        <label for="miTerms" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miTerms" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="terms_accepted" value="Yes: $180 diagnostic pays for testing time and is not refunded if the fault does not show up or the card is not worth repairing; $15 handling is added to a posted return" required><span>I have read the <a href="../terms.html" target="_blank" rel="noopener">repair terms</a>. I understand the $180 diagnostic pays for testing time, so it is not refunded if the fault does not show up or the card is not worth repairing. If you post my card back, a $15 handling fee is added to the postage. This does not limit my rights under the Australian Consumer Law.</span></label>
 
                                         <label class="gpu-hp" for="miBot" aria-hidden="true">Leave this empty<input id="miBot" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
 
@@ -635,7 +635,7 @@
      "name": "Can you post my repaired card to a PO Box in the Tweed?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, returns to a PO Box are no problem, on the Tweed or Gold Coast side. Either put a prepaid return label in with the card, or let the return postage be added to your invoice at cost. You still choose the service and cover for the journey home, and the card is sent once the invoice is paid. Express keeps the return to an estimated single business day."
+      "text": "Yes, returns to a PO Box are no problem, on the Tweed or Gold Coast side. Either put a prepaid return label in with the card, or let the return postage be added to your invoice at cost. We also charge a $15 handling fee for each return. You still choose the service and cover for the journey home, and the card is sent once the invoice is paid. Express keeps the return to an estimated single business day."
      }
     }
    ]
