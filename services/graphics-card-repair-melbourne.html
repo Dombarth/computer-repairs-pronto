@@ -244,6 +244,8 @@
                 <div class="note"><p><strong>Worth knowing:</strong> if a card arrives broken because the packing was not up to the job, Australia Post pays nothing. A claim also needs your proof of lodgement and some proof of what the card is worth, and it has to go in within six months.</p></div>
                 <p>We take any desktop GeForce or Radeon card, regardless of which board maker built it: ASUS, MSI, Gigabyte, Zotac, Palit, PNY, Sapphire and others. Repair most often pays off on the RTX 30, 40 and 50 generations and on the Radeon RX 6000 to 9000 families.</p>
 
+                <div style="border-left:4px solid #f97316;background:#f8fafc;padding:16px 18px;margin:24px 0;"><h3 style="margin-top:0;">Repair or diagnostic only: when you are told the fault</h3><p><strong>Repair: $180 diagnostic, waived if you go ahead.</strong> We find the fault and give you a fixed repair price. We do not tell you what the fault is until the repair balance is paid. If you decide not to go ahead, or the card cannot be repaired, it is not disclosed.</p><p style="margin-bottom:0;"><strong>Diagnostic only: $350, paid before we start.</strong> Once it is paid, we test the card and email you a <a href="graphics-card-fault-report.html">written report of what failed</a>. The card comes back unrepaired.</p></div>
+
                 <h2>Packing and posting from Melbourne</h2>
                 <ol>
                 <li><strong>Use the counter.</strong> Hand the parcel over at a Post Office on a weekday rather than using a red box or Parcel Locker. The guarantee stays intact and you walk out with proof of lodgement.</li>
@@ -264,7 +266,7 @@
 
                 <h2>Questions</h2>
                 <h3>Can a graphics card be repaired?</h3>
-                <p>Often, yes. A dead or misbehaving card has usually lost one supporting component, such as a MOSFET in the power section, a GDDR memory package, a connector or the BIOS chip, and that component can be swapped. The bench diagnostic looks for it before anything is spent on parts. Some cards are beyond saving, and when that is the outcome you pay $180 plus return postage to Melbourne and $15 handling, along with an explanation of what failed.</p>
+                <p>Often, yes. A dead or misbehaving card has usually lost one supporting component, such as a MOSFET in the power section, a GDDR memory package, a connector or the BIOS chip, and that component can be swapped. The bench diagnostic looks for it before anything is spent on parts. Some cards are beyond saving, and when that is the outcome you pay $180 plus return postage to Melbourne and $15 handling, and nothing else.</p>
                 <h3>How much does GPU repair cost in Melbourne?</h3>
                 <p>The same as it costs in Sydney, because the card comes to the same bench. Repasting and firmware recovery begin from $330. A connector costs from $370, a power stage from $430, memory chip work from $530 and a reball from $630. The $180 diagnostic comes off the bill if you proceed. On top of that you pay postage in both directions, using whichever Australia Post service and level of cover you pick. We add $15 handling to the return.</p>
                 <h3>Can you fix a melted 12VHPWR connector?</h3>
@@ -282,6 +284,8 @@
                                         <input type="hidden" name="subject" value="Mail-in graphics card repair request (Melbourne page) - computerrepairspronto.com.au">
                                         <input type="hidden" name="from_name" value="Computer Repairs Pronto website">
                                         <input type="hidden" name="source_page" value="/services/graphics-card-repair-melbourne">
+
+                                        <fieldset style="border:0;margin:0 0 16px;padding:0;min-width:0;"><legend style="font-weight:600;padding:0 0 8px;">Which service do you want?</legend><label for="miRep" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miRep" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="radio" name="service" value="Repair: $180 diagnostic, waived if they go ahead. Fault not disclosed until the repair balance is paid" required><span><strong>Repair: $180 diagnostic</strong>, waived if you go ahead. We find the fault and give you a fixed repair price. We do not tell you what the fault is until the repair balance is paid.</span></label><label for="miDia" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miDia" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="radio" name="service" value="Diagnostic only: $350 paid first, then a written report of what failed. Card returned unrepaired" required><span><strong>Diagnostic only: $350</strong>, paid before we start. Once it is paid, we test the card and email you a written report of what failed. The card comes back unrepaired.</span></label><p class="gpu-fine">Any likely cause we suggest before testing is a guess from your description, not a diagnosis.</p></fieldset>
 
                                         <label for="miCard">Which card?</label>
                                         <select id="miCard" name="card">
@@ -341,7 +345,7 @@
                                         <label for="miMsg">Anything else? <span style="font-weight:400;">(optional)</span></label>
                                         <textarea id="miMsg" name="message" placeholder="When it started, what you have already tried, whether it has been opened before, and whether you run AI models on it."></textarea>
 
-                        <label for="miTerms" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miTerms" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="terms_accepted" value="Yes: $180 diagnostic pays for testing time and is not refunded if the fault does not show up or the card is not worth repairing" required><span>I have read the <a href="../terms.html" target="_blank" rel="noopener">repair terms</a>. I understand the $180 diagnostic pays for testing time, so it is not refunded if the fault does not show up or the card is not worth repairing. This does not limit my rights under the Australian Consumer Law.</span></label>
+                        <label for="miTerms" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miTerms" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="terms_accepted" value="Yes: diagnostic fee pays for testing time and is not refunded if the fault does not show up or the card is not worth repairing; for a repair, the fault is not disclosed until the repair balance is paid" required><span>I have read the <a href="../terms.html" target="_blank" rel="noopener">repair terms</a>. I understand the diagnostic fee pays for testing time, so it is not refunded if the fault does not show up or the card is not worth repairing. <strong>If I choose a repair, I will not be told what the fault is until the repair balance is paid.</strong> This does not limit my rights under the Australian Consumer Law.</span></label>
 
                         <label for="miFee" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miFee" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="handling_fee_accepted" value="Yes: agrees to the $15 handling fee on top of return postage if the card is posted back" required><span>If you post my card back, I agree to pay a $15 handling fee on top of the return postage.</span></label>
 
@@ -603,7 +607,7 @@
      "name": "Can a graphics card be repaired?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Often, yes. A dead or misbehaving card has usually lost one supporting component, such as a MOSFET in the power section, a GDDR memory package, a connector or the BIOS chip, and that component can be swapped. The bench diagnostic looks for it before anything is spent on parts. Some cards are beyond saving, and when that is the outcome you pay $180 plus return postage to Melbourne and $15 handling, along with an explanation of what failed."
+      "text": "Often, yes. A dead or misbehaving card has usually lost one supporting component, such as a MOSFET in the power section, a GDDR memory package, a connector or the BIOS chip, and that component can be swapped. The bench diagnostic looks for it before anything is spent on parts. Some cards are beyond saving, and when that is the outcome you pay $180 plus return postage to Melbourne and $15 handling, and nothing else."
      }
     },
     {

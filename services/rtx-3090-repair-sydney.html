@@ -477,7 +477,7 @@
                 <li><strong>Damage from a poor earlier repair,</strong> such as torn pads under a memory chip.</li>
                 </ul>
 
-                <p>If your card falls into one of these, we tell you after the diagnostic. You pay the $180 and any return postage plus $15 handling, and you get an explanation of what failed.</p>
+                <p>If your card falls into one of these, we tell you after the diagnostic. You pay the $180 and any return postage plus $15 handling.</p>
 
                 <h2 id="cost">RTX 3090 Repair Cost</h2>
 
@@ -494,6 +494,8 @@
                 </tbody></table></div>
 
                 <p>Interstate customers also pay postage both ways and choose their own service and insurance. We add $15 handling to the return.</p>
+
+                <div style="border-left:4px solid #f97316;background:#f8fafc;padding:16px 18px;margin:24px 0;"><h3 style="margin-top:0;">Repair or Diagnostic Only: When You Are Told the Fault</h3><p><strong>Repair: $180 diagnostic, waived if you go ahead.</strong> We find the fault and give you a fixed repair price. We do not tell you what the fault is until the repair balance is paid. If you decide not to go ahead, or the card cannot be repaired, it is not disclosed.</p><p style="margin-bottom:0;"><strong>Diagnostic only: $350, paid before we start.</strong> Once it is paid, we test the card and email you a <a href="graphics-card-fault-report.html">written report of what failed</a>. The card comes back unrepaired.</p></div>
 
                 <h2 id="worth-repairing">Is an RTX 3090 Still Worth Repairing?</h2>
 
@@ -530,7 +532,7 @@
 
                 <h2 id="after-repair">What Happens After the Repair?</h2>
 
-                <p><strong>A repaired RTX 3090 is tested before it goes back, and you are told what was replaced and why.</strong> Testing covers:</p>
+                <p><strong>A repaired RTX 3090 is tested before it goes back, and once the repair balance is paid you are told what was replaced and why.</strong> Testing covers:</p>
 
                 <ul>
                 <li>The computer detects the card normally.</li>
@@ -744,6 +746,8 @@
                                         <input type="hidden" name="from_name" value="Computer Repairs Pronto website">
                                         <input type="hidden" name="source_page" value="/services/rtx-3090-repair-sydney">
 
+                                        <fieldset style="border:0;margin:0 0 16px;padding:0;min-width:0;"><legend style="font-weight:600;padding:0 0 8px;">Which service do you want?</legend><label for="gpuRep" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="gpuRep" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="radio" name="service" value="Repair: $180 diagnostic, waived if they go ahead. Fault not disclosed until the repair balance is paid" required><span><strong>Repair: $180 diagnostic</strong>, waived if you go ahead. We find the fault and give you a fixed repair price. We do not tell you what the fault is until the repair balance is paid.</span></label><label for="gpuDia" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="gpuDia" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="radio" name="service" value="Diagnostic only: $350 paid first, then a written report of what failed. Card returned unrepaired" required><span><strong>Diagnostic only: $350</strong>, paid before we start. Once it is paid, we test the card and email you a written report of what failed. The card comes back unrepaired.</span></label><p class="gpu-fine">Any likely cause we suggest before testing is a guess from your description, not a diagnosis.</p></fieldset>
+
                                         <label for="gpuCard">Which card?</label>
                                         <select id="gpuCard" name="card">
                                             <option>RTX 5090</option><option>RTX 5080</option><option>RTX 4090</option>
@@ -784,7 +788,9 @@
                                         <label for="gpuMsg">Anything else? <span style="font-weight:400;">(optional)</span></label>
                                         <textarea id="gpuMsg" name="message" placeholder="When it started, what you have already tried, anything unusual, and whether you run AI models on it."></textarea>
 
-                                        <label for="gpuFee" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="gpuFee" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="handling_fee_accepted" value="Yes: agrees to the $15 handling fee on top of return postage if the card is posted back" required><span>If you post my card back, I agree to pay a $15 handling fee on top of the return postage. There is no fee if I collect it. Details are in the <a href="../terms.html" target="_blank" rel="noopener">repair terms</a>.</span></label>
+                                        <label for="gpuTerms" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="gpuTerms" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="terms_accepted" value="Yes: diagnostic fee pays for testing time and is not refunded if the fault does not show up or the card is not worth repairing; for a repair, the fault is not disclosed until the repair balance is paid" required><span>I have read the <a href="../terms.html" target="_blank" rel="noopener">repair terms</a>. I understand the diagnostic fee pays for testing time, so it is not refunded if the fault does not show up or the card is not worth repairing. <strong>If I choose a repair, I will not be told what the fault is until the repair balance is paid.</strong> This does not limit my rights under the Australian Consumer Law.</span></label>
+
+                                        <label for="gpuFee" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="gpuFee" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="handling_fee_accepted" value="Yes: agrees to the $15 handling fee on top of return postage if the card is posted back" required><span>If you post my card back, I agree to pay a $15 handling fee on top of the return postage. There is no fee if I collect it.</span></label>
 
                                         <label class="gpu-hp" for="gpuBot" aria-hidden="true">Leave this empty<input id="gpuBot" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
 

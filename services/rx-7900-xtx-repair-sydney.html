@@ -486,7 +486,7 @@
                 <li><strong>A previous repair gone wrong,</strong> for example lifted solder pads beneath a memory chip or the package.</li>
                 </ul>
 
-                <p>You are told after the diagnostic and pay the $180 and any return postage plus $15 handling, nothing else, with an explanation of what failed.</p>
+                <p>You are told after the diagnostic and pay the $180 and any return postage plus $15 handling, and nothing else.</p>
 
                 <h2 id="cost">RX 7900 XTX Repair Cost</h2>
 
@@ -503,6 +503,8 @@
                 </tbody></table></div>
 
                 <p>Call 02 8428 9224 with the card model and the fault for a starting price. Posting from another state? Postage each way is on you, and so is the choice of service and cover.</p>
+
+                <div style="border-left:4px solid #f97316;background:#f8fafc;padding:16px 18px;margin:24px 0;"><h3 style="margin-top:0;">Repair or Diagnostic Only: When You Are Told the Fault</h3><p><strong>Repair: $180 diagnostic, waived if you go ahead.</strong> We find the fault and give you a fixed repair price. We do not tell you what the fault is until the repair balance is paid. If you decide not to go ahead, or the card cannot be repaired, it is not disclosed.</p><p style="margin-bottom:0;"><strong>Diagnostic only: $350, paid before we start.</strong> Once it is paid, we test the card and email you a <a href="graphics-card-fault-report.html">written report of what failed</a>. The card comes back unrepaired.</p></div>
 
                 <h2 id="worth-repairing">Is an RX 7900 XTX Worth Repairing?</h2>
 
@@ -531,7 +533,7 @@
 
                 <h2 id="after-repair">After the Repair: Testing, Return and Warranty</h2>
 
-                <p><strong>A repaired RX 7900 card is tested before it leaves, and you are told what was replaced and why.</strong></p>
+                <p><strong>A repaired RX 7900 card is tested before it leaves, and once the repair balance is paid you are told what was replaced and why.</strong></p>
 
                 <ul>
                 <li>Detected normally, with the PCIe link at full width and speed.</li>
@@ -602,7 +604,7 @@
                 <dt>What diagnosis usually finds</dt><dd>Errors spread across both chips of one memory slice, with testing pointing to the memory cache die that drives them rather than to either chip.</dd>
                 <dt>The repair</dt><dd>None is possible, as no single die can be swapped. Warranty, if it still applies, or a replacement card.</dd>
                 <dt>Price and bench time</dt><dd>The $180 diagnostic and any return postage plus $15 handling</dd>
-                <dt>Before it goes back</dt><dd>You receive the test results and an explanation of why the card cannot be repaired.</dd>
+                <dt>Before it goes back</dt><dd>We tell you the card cannot be repaired. What failed, in writing, is our $350 fault report.</dd>
                 </dl>
                 </div>
 
@@ -684,7 +686,7 @@
                 <ol>
                 <li>Use the enquiry form below or ring 02 8428 9224. You get a job number and the workshop address along with the likely fault and a starting price.</li>
                 <li>Send just the card with its cooler still on. Bag it in anti-static plastic, then box it firmly with 5cm or more of padding all round and a note of the job number. An XTX is long and heavy, so it must not be able to slide inside the box.</li>
-                <li>You hear from us when it lands, then get the diagnosis and a fixed quote to approve or decline.</li>
+                <li>You hear from us when it lands, then get a fixed quote to approve or decline.</li>
                 <li>Once repaired and tested, it travels home on your prepaid label, or we add the return postage to the invoice at cost. Whichever you pick, $15 handling is added. Any insurance must already be on a prepaid label, as we cannot add it later.</li>
                 </ol>
 
@@ -727,6 +729,8 @@
                                         <input type="hidden" name="from_name" value="Computer Repairs Pronto website">
                                         <input type="hidden" name="source_page" value="/services/rx-7900-xtx-repair-sydney">
 
+                                        <fieldset style="border:0;margin:0 0 16px;padding:0;min-width:0;"><legend style="font-weight:600;padding:0 0 8px;">Which service do you want?</legend><label for="gpuRep" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="gpuRep" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="radio" name="service" value="Repair: $180 diagnostic, waived if they go ahead. Fault not disclosed until the repair balance is paid" required><span><strong>Repair: $180 diagnostic</strong>, waived if you go ahead. We find the fault and give you a fixed repair price. We do not tell you what the fault is until the repair balance is paid.</span></label><label for="gpuDia" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="gpuDia" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="radio" name="service" value="Diagnostic only: $350 paid first, then a written report of what failed. Card returned unrepaired" required><span><strong>Diagnostic only: $350</strong>, paid before we start. Once it is paid, we test the card and email you a written report of what failed. The card comes back unrepaired.</span></label><p class="gpu-fine">Any likely cause we suggest before testing is a guess from your description, not a diagnosis.</p></fieldset>
+
                                         <label for="gpuCard">Which card?</label>
                                         <select id="gpuCard" name="card">
                                             <option>RTX 5090</option><option>RTX 5080</option><option>RTX 4090</option>
@@ -767,7 +771,9 @@
                                         <label for="gpuMsg">Anything else? <span style="font-weight:400;">(optional)</span></label>
                                         <textarea id="gpuMsg" name="message" placeholder="When it started, what you have already tried, anything unusual, and whether you run AI models on it."></textarea>
 
-                                        <label for="gpuFee" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="gpuFee" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="handling_fee_accepted" value="Yes: agrees to the $15 handling fee on top of return postage if the card is posted back" required><span>If you post my card back, I agree to pay a $15 handling fee on top of the return postage. There is no fee if I collect it. Details are in the <a href="../terms.html" target="_blank" rel="noopener">repair terms</a>.</span></label>
+                                        <label for="gpuTerms" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="gpuTerms" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="terms_accepted" value="Yes: diagnostic fee pays for testing time and is not refunded if the fault does not show up or the card is not worth repairing; for a repair, the fault is not disclosed until the repair balance is paid" required><span>I have read the <a href="../terms.html" target="_blank" rel="noopener">repair terms</a>. I understand the diagnostic fee pays for testing time, so it is not refunded if the fault does not show up or the card is not worth repairing. <strong>If I choose a repair, I will not be told what the fault is until the repair balance is paid.</strong> This does not limit my rights under the Australian Consumer Law.</span></label>
+
+                                        <label for="gpuFee" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="gpuFee" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="handling_fee_accepted" value="Yes: agrees to the $15 handling fee on top of return postage if the card is posted back" required><span>If you post my card back, I agree to pay a $15 handling fee on top of the return postage. There is no fee if I collect it.</span></label>
 
                                         <label class="gpu-hp" for="gpuBot" aria-hidden="true">Leave this empty<input id="gpuBot" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
 

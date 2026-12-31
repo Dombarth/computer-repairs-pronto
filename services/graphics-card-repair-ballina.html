@@ -213,7 +213,7 @@
                 <li>How many months of warranty?</li>
                 <li>What is the bill if it cannot be saved?</li>
                 </ul>
-                <p>Ours: component level; from $330, fixed after diagnosis; 12 months on parts and labour, for the same fault; $180, return postage and $15 handling, plus a plain account of the fault.</p>
+                <p>Ours: component level; from $330, fixed after diagnosis; 12 months on parts and labour, for the same fault; $180, return postage and $15 handling.</p>
                 <p>Stay local when the card is worth little second-hand, when a driver or software fault has not been ruled out, or when the card can still go back under warranty. A local shop can also prove the card is the culprit by trying another in your PC, and our <a href="/guides/gpu-artifacting">artefacting guide</a> has self-checks.</p>
 
                 <h2>Coastal weather in Ballina and how cards fail in it</h2>
@@ -236,6 +236,8 @@
                 </tbody></table></div>
                 <p>The Extra Cover row: Parcel Post and Express Post each carry $100 of included cover, and anything above that is bought in $100 steps (part-steps count whole) at $2.50, to a $5,000 ceiling. A card you value at $3,800 leaves $3,700 to cover: 37 steps, $92.50 a leg. Items over $500 must travel Signature on Delivery, $2.95. Claims require proof of lodgement and value inside six months, and poor packing means no payout. Sendle offers $100 included and up to $1,500; CouriersPlease's included cover omits electronic devices.</p>
                 <p>Desktop NVIDIA GeForce and AMD Radeon cards are all in scope, whether MSI, PowerColor, EVGA, ASUS, Palit or XFX built them. The best repair candidates are usually newer: GeForce RTX 30 to 50 series, Radeon RX 6000 to 9000.</p>
+
+                <div style="border-left:4px solid #f97316;background:#f8fafc;padding:16px 18px;margin:24px 0;"><h3 style="margin-top:0;">Repair or diagnostic only: when you are told the fault</h3><p><strong>Repair: $180 diagnostic, waived if you go ahead.</strong> We find the fault and give you a fixed repair price. We do not tell you what the fault is until the repair balance is paid. If you decide not to go ahead, or the card cannot be repaired, it is not disclosed.</p><p style="margin-bottom:0;"><strong>Diagnostic only: $350, paid before we start.</strong> Once it is paid, we test the card and email you a <a href="graphics-card-fault-report.html">written report of what failed</a>. The card comes back unrepaired.</p></div>
 
                 <h2>Sending a card from Ballina or Byron Bay</h2>
                 <ul class="service-list">
@@ -264,7 +266,7 @@
                 <h3>What does graphics card repair cost from Ballina, postage and cover included?</h3>
                 <p>Repairs are from $330 (thermal or firmware), from $370 (connectors), from $430 (power stages), from $530 (memory) and from $630 (reball). You pay the $180 diagnostic only when no repair follows. Postage is yours each way at the service you pick. A $15 handling fee is added to the return. For a card you value at $3,800, Extra Cover is $92.50 per leg, and Signature on Delivery adds $2.95 because the value is over $500.</p>
                 <h3>My PC died during the cyclone power cuts. Is the graphics card finished?</h3>
-                <p>Not necessarily. NSW SES notes that a storm can cause power surges, and surges are one way a card's power stages die; we replace those from $430. The damage may also sit in the power supply or motherboard, so test the card in a second machine if one is available. Next time the power goes, switch off and unplug, as NSW SES advises. For an insurance claim, the diagnosis we email is written evidence of the failed part and the repair price.</p>
+                <p>Not necessarily. NSW SES notes that a storm can cause power surges, and surges are one way a card's power stages die; we replace those from $430. The damage may also sit in the power supply or motherboard, so test the card in a second machine if one is available. Next time the power goes, switch off and unplug, as NSW SES advises. For an insurance claim, the quote we email gives the repair price, and our $350 fault report is written evidence of the failed part.</p>
 
                 <h2 id="mail-in-form">Start a Mail-In GPU Repair from Ballina</h2>
                 <p>Tell us the card and what it is doing. We come back with the likely cause, a starting price, the workshop address and your job number.</p>
@@ -274,6 +276,8 @@
                                         <input type="hidden" name="subject" value="Mail-in graphics card repair request (Ballina page) - computerrepairspronto.com.au">
                                         <input type="hidden" name="from_name" value="Computer Repairs Pronto website">
                                         <input type="hidden" name="source_page" value="/services/graphics-card-repair-ballina">
+
+                                        <fieldset style="border:0;margin:0 0 16px;padding:0;min-width:0;"><legend style="font-weight:600;padding:0 0 8px;">Which service do you want?</legend><label for="miRep" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miRep" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="radio" name="service" value="Repair: $180 diagnostic, waived if they go ahead. Fault not disclosed until the repair balance is paid" required><span><strong>Repair: $180 diagnostic</strong>, waived if you go ahead. We find the fault and give you a fixed repair price. We do not tell you what the fault is until the repair balance is paid.</span></label><label for="miDia" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miDia" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="radio" name="service" value="Diagnostic only: $350 paid first, then a written report of what failed. Card returned unrepaired" required><span><strong>Diagnostic only: $350</strong>, paid before we start. Once it is paid, we test the card and email you a written report of what failed. The card comes back unrepaired.</span></label><p class="gpu-fine">Any likely cause we suggest before testing is a guess from your description, not a diagnosis.</p></fieldset>
 
                                         <label for="miCard">Which card?</label>
                                         <select id="miCard" name="card">
@@ -333,7 +337,7 @@
                                         <label for="miMsg">Anything else? <span style="font-weight:400;">(optional)</span></label>
                                         <textarea id="miMsg" name="message" placeholder="When it started, what you have already tried, whether it has been opened before, and whether you run AI models on it."></textarea>
 
-                        <label for="miTerms" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miTerms" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="terms_accepted" value="Yes: $180 diagnostic pays for testing time and is not refunded if the fault does not show up or the card is not worth repairing" required><span>I have read the <a href="../terms.html" target="_blank" rel="noopener">repair terms</a>. I understand the $180 diagnostic pays for testing time, so it is not refunded if the fault does not show up or the card is not worth repairing. This does not limit my rights under the Australian Consumer Law.</span></label>
+                        <label for="miTerms" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miTerms" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="terms_accepted" value="Yes: diagnostic fee pays for testing time and is not refunded if the fault does not show up or the card is not worth repairing; for a repair, the fault is not disclosed until the repair balance is paid" required><span>I have read the <a href="../terms.html" target="_blank" rel="noopener">repair terms</a>. I understand the diagnostic fee pays for testing time, so it is not refunded if the fault does not show up or the card is not worth repairing. <strong>If I choose a repair, I will not be told what the fault is until the repair balance is paid.</strong> This does not limit my rights under the Australian Consumer Law.</span></label>
 
                         <label for="miFee" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miFee" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="handling_fee_accepted" value="Yes: agrees to the $15 handling fee on top of return postage if the card is posted back" required><span>If you post my card back, I agree to pay a $15 handling fee on top of the return postage.</span></label>
 
@@ -636,7 +640,7 @@
      "name": "My PC died during the cyclone power cuts. Is the graphics card finished?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Not necessarily. NSW SES notes that a storm can cause power surges, and surges are one way a card's power stages die; we replace those from $430. The damage may also sit in the power supply or motherboard, so test the card in a second machine if one is available. Next time the power goes, switch off and unplug, as NSW SES advises. For an insurance claim, the diagnosis we email is written evidence of the failed part and the repair price."
+      "text": "Not necessarily. NSW SES notes that a storm can cause power surges, and surges are one way a card's power stages die; we replace those from $430. The damage may also sit in the power supply or motherboard, so test the card in a second machine if one is available. Next time the power goes, switch off and unplug, as NSW SES advises. For an insurance claim, the quote we email gives the repair price, and our $350 fault report is written evidence of the failed part."
      }
     }
    ]
