@@ -261,7 +261,7 @@
                 <h3>Can you send the repaired card to an Armidale PO Box?</h3>
                 <p>Yes. We return cards to a PO Box or a street address, whichever you give us, which helps if nobody is home during the day. Include a prepaid return label with the card, or we add the return postage at cost to the invoice, and the card is dispatched once it is paid. Remember that Signature on Delivery is compulsory for anything valued over $500.</p>
                 <h3>Can a card that is completely dead be brought back?</h3>
-                <p>Often it can. A card with no sign of life may have a fault on its power side, such as a shorted power stage, and that part can be replaced. The diagnostic, $180 and waived if you proceed, is how we find out. Some cards cannot be saved, for example when the GPU itself has failed; then you pay the diagnostic and return postage, and we explain what went wrong.</p>
+                <p>Often it can. A card with no sign of life may have a fault on its power side, such as a shorted power stage, and that part can be replaced. The diagnostic, $180 and waived if you proceed, is how we check. Some cards cannot be saved, for example when the GPU itself has failed; then you pay the diagnostic and return postage, and we explain what went wrong.</p>
 
                 <h2 id="mail-in-form">Start a Mail-In GPU Repair from Armidale</h2>
                 <p>Tell us the card and what it is doing. We come back with the likely cause, a starting price, the workshop address and your job number.</p>
@@ -327,7 +327,9 @@
                                         <input id="miSearch" name="search_words" type="text" maxlength="150" required placeholder="e.g. graphics card repair">
 
                                         <label for="miMsg">Anything else? <span style="font-weight:400;">(optional)</span></label>
-                                        <textarea id="miMsg" name="message" placeholder="When it started, what you have already tried, whether it has been opened before."></textarea>
+                                        <textarea id="miMsg" name="message" placeholder="When it started, what you have already tried, whether it has been opened before, and whether you run AI models on it."></textarea>
+
+                        <label for="miTerms" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miTerms" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="terms_accepted" value="Yes: $180 diagnostic pays for testing time and is not refunded if the fault does not show up or the card is not worth repairing" required><span>I have read the <a href="../terms.html" target="_blank" rel="noopener">repair terms</a>. I understand the $180 diagnostic pays for testing time, so it is not refunded if the fault does not show up or the card is not worth repairing. This does not limit my rights under the Australian Consumer Law.</span></label>
 
                                         <label class="gpu-hp" for="miBot" aria-hidden="true">Leave this empty<input id="miBot" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
 
@@ -632,7 +634,7 @@
      "name": "Can a card that is completely dead be brought back?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Often it can. A card with no sign of life may have a fault on its power side, such as a shorted power stage, and that part can be replaced. The diagnostic, $180 and waived if you proceed, is how we find out. Some cards cannot be saved, for example when the GPU itself has failed; then you pay the diagnostic and return postage, and we explain what went wrong."
+      "text": "Often it can. A card with no sign of life may have a fault on its power side, such as a shorted power stage, and that part can be replaced. The diagnostic, $180 and waived if you proceed, is how we check. Some cards cannot be saved, for example when the GPU itself has failed; then you pay the diagnostic and return postage, and we explain what went wrong."
      }
     }
    ]

@@ -188,7 +188,7 @@
     <section class="page-content">
         <div class="container">
             <div class="content-area">
-                <p>Yes. A faulty graphics card (GPU) can go in the post from Perth to our Sydney workshop and be repaired at component level: we find the one part on the board that failed, such as a memory chip, a power stage or a burnt-out connector, and fit a new one, so the card itself is saved. Prices begin from $330. We charge $180 for the bench diagnostic and deduct it from the invoice when you approve the repair, and the components we fit are under warranty for 12 months, which applies if the fault they fixed comes back.</p>
+                <p>Yes. A faulty graphics card (GPU) can go in the post from Perth to our Sydney workshop and be repaired at component level: we look for the one part on the board that failed, such as a memory chip, a power stage or a burnt-out connector, and fit a new one, so the card itself is saved. Prices begin from $330. We charge $180 for the bench diagnostic and deduct it from the invoice when you approve the repair, and the components we fit are under warranty for 12 months, which applies if the fault they fixed comes back.</p>
                 <p>Be clear on the geography: we have no Perth premises of any kind. The bench is in the Hills District of north-west Sydney, near Castle Hill, where we have done board work since 2006, so your card crosses the continent twice. The process is the same from every state and is explained on our <a href="/services/graphics-card-repair-australia">Australia-wide mail-in repair page</a>. This page covers what changes when a card starts in WA: slower post, an Express Post rule unique to Perth, and the summer heat.</p>
                 <p><a class="btn" href="#mail-in-form">Start a mail-in request</a></p>
 
@@ -224,7 +224,7 @@
                 <p>Bureau of Meteorology records give Perth a mean maximum of 29.6°C in December, 31.4°C in January and 31.7°C in February. That February average is the highest of any Australian capital, a shade above Darwin's 31.5°C. It is an outdoor figure, not the temperature inside your case, but a card breathing warm room air all summer spends more hours near its thermal limits. The first casualties are the materials that carry heat away from the chips:</p>
                 <ul>
                 <li><strong>Paste and pads.</strong> Paste dries and pads harden, so the cooler no longer presses evenly on the core and memory. Expect fans that never settle, clocks sagging mid-game and a wide gap between hotspot and core temperatures. A thermal service, from $330 and one to two bench days, can be the whole fix when overheating is the only fault.</li>
-                <li><strong>Hot memory.</strong> Artefacting that starts only once a game has warmed the card can be memory overheating through worn pads (a thermal service) or a failing chip (replacement from $530). The diagnostic tells us which.</li>
+                <li><strong>Hot memory.</strong> Artefacting that starts only once a game has warmed the card can be memory overheating through worn pads (a thermal service) or a failing chip (replacement from $530). The diagnostic is how we check which.</li>
                 </ul>
                 <p>If your card only misbehaves when the weather turns hot, say so on the form. It is a useful clue.</p>
 
@@ -337,7 +337,9 @@
                                         <input id="miSearch" name="search_words" type="text" maxlength="150" required placeholder="e.g. graphics card repair">
 
                                         <label for="miMsg">Anything else? <span style="font-weight:400;">(optional)</span></label>
-                                        <textarea id="miMsg" name="message" placeholder="When it started, what you have already tried, whether it has been opened before."></textarea>
+                                        <textarea id="miMsg" name="message" placeholder="When it started, what you have already tried, whether it has been opened before, and whether you run AI models on it."></textarea>
+
+                        <label for="miTerms" style="font-weight:400;display:flex;gap:10px;align-items:flex-start;"><input id="miTerms" style="width:18px;height:18px;min-height:0;margin:3px 0 0;padding:0;flex:none;" type="checkbox" name="terms_accepted" value="Yes: $180 diagnostic pays for testing time and is not refunded if the fault does not show up or the card is not worth repairing" required><span>I have read the <a href="../terms.html" target="_blank" rel="noopener">repair terms</a>. I understand the $180 diagnostic pays for testing time, so it is not refunded if the fault does not show up or the card is not worth repairing. This does not limit my rights under the Australian Consumer Law.</span></label>
 
                                         <label class="gpu-hp" for="miBot" aria-hidden="true">Leave this empty<input id="miBot" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
 
